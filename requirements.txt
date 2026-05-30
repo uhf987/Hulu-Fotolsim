@@ -1,0 +1,7 @@
+PyQt6>=6.4.0
+# Yüz tanıma için (isteğe bağlı ama önerilir):
+face-recognition>=1.3.0
+opencv-python>=4.8.0
+# Not: face-recognition, dlib'e bağlıdır.
+# Windows kurulumu için: pip install cmake, ardından pip install dlib
+# veya: pip install dlib‑binary (eğer mevcutsa)

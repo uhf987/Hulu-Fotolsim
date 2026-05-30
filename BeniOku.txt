@@ -1,0 +1,64 @@
+======================================================================
+              FOTOISIM - HIZLI FOTOĞRAF ADLANDIRICI
+======================================================================
+
+FotoIsim uygulamasına hoş geldiniz! Bu not defteri belgesi, uygulamanın
+hızlıca nasıl kullanılacağını ve klavye kısayollarını açıklamaktadır.
+
+----------------------------------------------------------------------
+1. KLAVYE KISAYOLLARI (Ultra Hızlı Çalışma İçin)
+----------------------------------------------------------------------
+Uygulamada fare kullanmadan sadece klavye ile çok hızlı ilerleyebilirsiniz:
+
+* ENTER veya CTRL+ENTER:
+  Girdiğiniz etiketlere göre fotoğrafı adlandırır ve otomatik olarak
+  bir sonraki fotoğrafa geçer.
+
+* SAĞ YÖN TUŞU (➔):
+  Görseli adlandırmadan atlar ve bir sonrakine geçer.
+  (Yazı yazma kutularının dışındayken çalışır).
+
+* SOL YÖN TUŞU (◀):
+  Bir önceki görsele geri döner (Giriş kutuları dışındayken çalışır).
+
+* CTRL + Z (Geri Al):
+  Son yaptığınız adlandırma işlemini iptal eder. Dosyanın ismini
+  klasörde eski haline döndürür ve sizi o fotoğrafa geri getirir.
+  Yanlış isim kaydettiğinizde hayat kurtarır!
+
+* ESCAPE (Esc):
+  O an yazılı olan veya seçili olan tüm etiketleri sıfırlar.
+
+----------------------------------------------------------------------
+2. UYGULAMANIN ÇALIŞTIRILMASI
+----------------------------------------------------------------------
+* EXE DOSYASINI ÇALIŞTIRMA (Hazır Paket):
+  "dist" klasörü içerisindeki "FotoIsim.exe" dosyasına çift tıklayarak
+  programı hiçbir yükleme yapmadan doğrudan çalıştırabilirsiniz.
+
+* PYTHON İLE ÇALIŞTIRMA (Kaynak Kod):
+  Eğer Python ile kaynak koddan çalıştırmak isterseniz, bu klasörde
+  bir komut satırı açıp şu adımları izleyin:
+  1) pip install -r requirements.txt
+  2) python main.py
+
+----------------------------------------------------------------------
+3. GITHUB'A YÜKLEME KILAVUZU
+----------------------------------------------------------------------
+Bu projeyi kendi GitHub hesabınıza yüklemek için:
+
+1) Bilgisayarınızda Git yüklü olmalıdır.
+2) Bu klasörde bir terminal/PowerShell açıp sırasıyla şu komutları yazın:
+   git init
+   git add .
+   git commit -m "İlk commit: FotoIsim uygulaması hazır"
+3) GitHub web sitesine gidip yeni bir boş depo (repository) oluşturun.
+4) GitHub'ın size verdiği komutları terminale yapıştırın:
+   git branch -M main
+   git remote add origin https://github.com/KULLANICI_ADINIZ/foto-renamer.git
+   git push -u origin main
+
+----------------------------------------------------------------------
+Herhangi bir sorunuzda veya geliştirmek istediğiniz yeni fikirlerde
+bana her zaman danışabilirsiniz. Başarılar dilerim!
+======================================================================
